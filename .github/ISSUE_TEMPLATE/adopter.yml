@@ -116,7 +116,7 @@ body:
       label: Logo (full color)
       description: Drag an image file here, or paste a link to one. SVG, or PNG with a transparent background. Only add a logo you are allowed to share.
     validations:
-      required: false
+      required: true
 
   - type: textarea
     id: logo-white
@@ -124,7 +124,7 @@ body:
       label: Logo (white)
       description: For dark backgrounds. Drag an image file here, or paste a link to one. SVG, or PNG with a transparent background.
     validations:
-      required: false
+      required: true
 
   - type: checkboxes
     id: consent
